@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Library - Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">SmartLib</div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="request.html">Request Book</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="profile.html" class="active">Profile</a></li>
+            <li><a href="#" id="logoutBtn" style="color: #ffcccb;">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="profile-container">
+            <h1>Student Profile</h1>
+
+            <div class="profile-card">
+                <div class="profile-header">
+                    <div class="profile-avatar" id="profileInitials">S</div>
+                    <h2 id="profileName">Student Name</h2>
+                </div>
+
+                <div class="profile-details">
+                    <div class="detail-row">
+                        <span>Email / ID:</span>
+                        <strong id="profileEmail">student@example.com</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Member Since:</span>
+                        <strong id="profileJoined">Dec 2024</strong>
+                    </div>
+                </div>
+
+                <div class="profile-actions">
+                    <button class="btn btn-secondary" id="editProfileBtn">Edit Profile</button>
+                    <button class="btn" style="background-color: var(--error-color);"
+                        onclick="handleLogout()">Logout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Library - Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">SmartLib</div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="request.html">Request Book</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="#" id="logoutBtn" style="color: #ffcccb;">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="contact-container">
+            <h1>Contact Us</h1>
+            <p>Have questions? Reach out to the library administration.</p>
+
+            <div class="contact-info">
+                <div class="info-item">
+                    <h3>Library Email</h3>
+                    <p>library@cbit.edu.in</p>
+                </div>
+                <div class="info-item">
+                    <h3>Phone Number</h3>
+                    <p>9849526698</p>
+                </div>
+                <div class="info-item">
+                    <h3>University</h3>
+                    <p>Chaitanya Bharathi Institute of Technology</p>
+                </div>
+            </div>
+
+            <div class="contact-form-section">
+                <h3>Send us a message</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" placeholder="Name">
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <input type="text" placeholder="How can we help?" style="height: 100px;">
+                        <!-- Simple text input simulating textarea for simplicity as requested -->
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

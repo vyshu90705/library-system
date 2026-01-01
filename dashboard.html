@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Library - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">SmartLib</div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html" class="active">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="request.html">Request Book</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="#" id="logoutBtn" style="color: #ffcccb;">Logout</a></li>
+        </ul>
+        <div style="font-size: 0.9rem;">
+            Hello, <span id="userNameDisplay">Student</span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container welcome-section">
+        <h1 id="welcomeMessage">Welcome back!</h1>
+        <p>Your portal to knowledge and resources. Explore our collection, check availability, and make requests easily.
+        </p>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Books</h3>
+                <p id="totalBooksCount">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Available</h3>
+                <p id="availableBooksCount">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>My Requests</h3>
+                <p id="myRequestsCount">0</p>
+            </div>
+        </div>
+
+        <div class="about-library">
+            <h2>About Smart Library</h2>
+            <p>
+                The Smart Library System is designed to simplify library operations for students and faculty.
+                We provide a seamless way to search for resources, check real-time availability, and submit book
+                requests online.
+                Our digital-first approach ensures that you spend less time searching and more time reading.
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
